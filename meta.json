@@ -1,0 +1,18 @@
+{
+ "block": 979179,
+ "block_time": "2026-12-07T18:04:26Z",
+ "count": 9075386,
+ "sha256": "000400ad7bd581708c917883e421800ecb64030c1a67de4cbeb96e64c2ddf4cf",
+ "entry_bytes": 6,
+ "pieces": 4096,
+ "piece_bytes": 15360,
+ "fingerprint": "first 6 bytes of SHA-256 of the address text",
+ "piece_format": "body mixed (XOR) with SHA-256('mask NAME I') blocks, then 32 bytes SHA-256 of the body; body = 4 bytes count, 4 bytes block (big-endian), fingerprints, zeros",
+ "chains": [
+  "Bitcoin Cash to block 980,570 (2026-12-06)",
+  "Litecoin to 2026-06-21",
+  "Dogecoin to 2024-11-13",
+  "Dash to 2023-05-29",
+  "Zcash to 2022-05-15"
+ ]
+}
